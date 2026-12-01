@@ -40,5 +40,9 @@ p { margin: 0 0 0.9rem; }
 .lead { font-size: 1.12rem; }
 .meta { color: var(--muted); font-size: 0.92rem; }
 .back { margin-bottom: 1.5rem; font-size: 0.95rem; }
+/* Apple's badge: at least 40 px tall, clear space of a quarter of its height. */
+.store { margin: 1.5rem 0 0.5rem; }
+.store a { display: inline-block; padding: 13px 0; }
+.store img { display: block; height: 50px; width: auto; }
 
 a { color: var(--link); text-underline-offset: 0.15em; }
